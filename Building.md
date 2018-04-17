@@ -9,7 +9,7 @@ Supported Operating Systems are show below:
 Cmake version 2.8 is the minimum version supported.	
 The cmake will create build environment for the c and c++ versions of the tools.
 ### Building ###
-After checking out the code from github from the following steps:
+After checking out the code from github perform the following steps:
 
     cd softwaretrace-ostools/processmanagment/os/c_cpp
     
