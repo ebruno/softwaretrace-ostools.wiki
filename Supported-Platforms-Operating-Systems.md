@@ -1,6 +1,6 @@
 ## Currently Supported
-| Operating System     | Versions | :Package Creation:         | Signed Packages |
-|----------------------| ---------| -------------------------|-----------------|
+| Operating System     | Versions | Package Creation         | Signed Packages |
+|----------------------| :---------:| -------------------------|-----------------|
 | Red Enterprise Linux | 7.N      |  Supports RPM            | In development  |
 | CentOS               | 7.N      |  Supports RPM            | In development  |
 | Fedora               | 27.N     |  Supports RPM            | In development  |
